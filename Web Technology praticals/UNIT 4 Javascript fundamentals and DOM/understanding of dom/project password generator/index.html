@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pass-key</title>
+</head>
+<body>
+    <header>
+        <h1>Pass-key</h1>
+        <p class="subtitle">Generate and save your passwords</p>
+    </header>
+
+    <main>
+        <form id="generator" class="card">
+            <h2>Generate password</h2>
+
+            <div class="password-box">
+                <span class="label">Password:</span>
+                <span id="password-holder"></span>
+            </div>
+
+            <div class="options">
+                <label><input type="checkbox" id="upper"> Uppercase</label>
+                <label><input type="checkbox" id="lower"> Lowercase</label>
+                <label><input type="checkbox" id="special-char"> Special characters</label>
+                <label><input type="checkbox" id="num"> Numbers</label>
+            </div>
+
+            <div class="length-row">
+                <label for="lenght">Length:</label>
+                <input type="number" value="6" id="lenght">
+            </div>
+
+            <button type="submit" id="btn-genetrate" class="btn primary">Generate</button>
+        </form>
+
+        <form id="save-password" class="card">
+            <h2>Save password</h2>
+            <input type="text" placeholder="App name" id="app-name">
+            <input type="text" placeholder="Password" id="app-password">
+            <button type="submit" class="btn primary">Save</button>
+        </form>
+
+        <section class="card">
+            <div class="saved-header">
+                <h2>Saved passwords</h2>
+                <button id="Clear" class="btn danger">Clear all</button>
+            </div>
+            <div id="display-pass"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

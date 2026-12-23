@@ -1,0 +1,121 @@
+/* Reset & consistent sizing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.35)),
+        url("https://images.pexels.com/photos/14370850/pexels-photo-14370850.jpeg?cs=srgb&dl=pexels-jupiter-354419528-14370850.jpg&fm=jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.Card {
+    width: 100%;
+    max-width: 340px;
+    min-height: 420px;
+    padding: 28px 24px;
+    text-align: center;
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    background-color: rgba(240, 248, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.Card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.32);
+}
+
+img {
+    height: 140px;
+    width: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    box-shadow: 0 8px 20px rgba(19, 33, 219, 0.2);
+    margin-bottom: 14px;
+    transition: transform 0.3s ease;
+}
+
+.Card:hover img {
+    transform: scale(1.04);
+}
+
+h1 {
+    color: #1321db;
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    margin-bottom: 4px;
+}
+
+h5 {
+    font-style: italic;
+    font-weight: 500;
+    font-size: 14px;
+    color: #1e3a8a;
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    background-color: rgba(255, 255, 255, 0.95);
+    color: #171816;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus {
+    border-color: #1321db;
+    box-shadow: 0 0 0 3px rgba(19, 33, 219, 0.15);
+}
+
+button {
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    background-color: #1321db;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(19, 33, 219, 0.25);
+    transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    background-color: #0e19a8;
+    box-shadow: 0 6px 16px rgba(19, 33, 219, 0.35);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+h4 {
+    color: crimson;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 600;
+    margin-top: 16px;
+}

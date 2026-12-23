@@ -1,0 +1,208 @@
+
+:root {
+    --primary: #222;
+    --primary-light: #333;
+    --accent: #e65c00;
+    --accent-hover: #cc5200;
+    --bg: #f5f5f5;
+    --card-bg: #ffffff;
+    --text: #333;
+    --border: #e0e0e0;
+    --radius: 12px;
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.12);
+    --transition: all 0.3s ease;
+}
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    text-align: center;
+    /* Keeps footer pushed to the bottom on short pages */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header {
+    background-color: var(--primary);
+    color: white;
+    padding: 25px 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+    font-size: 2rem;
+}
+
+nav {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: var(--transition);
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: var(--accent);
+}
+
+
+h2 {
+    color: var(--primary);
+    margin: 40px 20px 25px;
+    font-size: 1.75rem;
+    position: relative;
+}
+
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--accent);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+
+.shoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    flex: 1; 
+}
+
+
+.shoe {
+    background-color: var(--card-bg);
+    padding: 18px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.shoe:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: #d0d0d0;
+}
+
+.shoe img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.4s ease;
+}
+
+
+.shoe:hover img {
+    transform: scale(1.04);
+}
+
+.shoe h3 {
+    color: var(--primary-light);
+    margin: 15px 0 8px;
+    font-size: 1.15rem;
+}
+
+.shoe p {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin: 0 0 18px;
+}
+
+
+button {
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 20px;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+button:hover {
+    background-color: var(--accent);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+
+footer {
+    background-color: var(--primary);
+    color: #ccc;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+    }
+
+    .shoes {
+        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .shoe {
+        padding: 12px;
+    }
+
+    .shoe img {
+        height: 150px;
+    }
+}
